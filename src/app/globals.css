@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Charte HADIKA (validée — section 8 du cahier des charges) */
+  --color-hadika-green: #075b39;
+  --color-hadika-green-dark: #05442b;
+  --color-hadika-leaf: #9bbe42;
+  --color-hadika-gold: #e7c85a;
+  --color-hadika-cream: #f8f5e9;
+  --color-hadika-surface: #ffffff;
+  --color-hadika-ink: #1b2a22;
+  --color-hadika-muted: #55665c;
+
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-hadika-cream);
+  color: var(--color-hadika-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-hadika-green);
+  outline-offset: 2px;
+}
